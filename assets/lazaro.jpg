@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070914"/><stop offset="1" stop-color="#171c35"/></linearGradient>
+    <radialGradient id="p"><stop stop-color="#8C5CFF" stop-opacity=".55"/><stop offset="1" stop-color="#8C5CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b"><stop stop-color="#42B9FF" stop-opacity=".35"/><stop offset="1" stop-color="#42B9FF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="170" cy="180" r="360" fill="url(#p)"/>
+  <circle cx="760" cy="820" r="390" fill="url(#b)"/>
+  <text x="450" y="550" text-anchor="middle" fill="#F4F5FF" font-family="Arial,sans-serif" font-size="210" font-weight="700">LM</text>
+  <text x="450" y="660" text-anchor="middle" fill="#9BA3BD" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">PHOTO PLACEHOLDER</text>
+  <text x="450" y="705" text-anchor="middle" fill="#9BA3BD" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">REPLACE WITH REAL PORTRAIT</text>
+</svg>
